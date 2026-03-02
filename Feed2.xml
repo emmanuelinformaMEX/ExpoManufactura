@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>¡Conoce Expo Manufactura MEDIA!</title>
+    <link>https://expomanufactura.com.mx/media/</link>
+    <description>Un espacio dedicado a información de la industria, conoce nuestros artículos.</description>
+    <language>es</language>
+    <lastBuildDate>Mon, 02 Mar 2026 12:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>Cómo entender los retos del talento en la industria</title>
+      <link>https://expomanufactura.com.mx/media/como-entender-los-retos-del-talento-en-la-industria/</link>
+      <description>La manufactura enfrenta retos laborales clave: vacantes, brechas de habilidades y transformación tecnológica, impulsando a Recursos Humanos a integrarse con producción, mantenimiento y calidad en el sistema operativo industrial.</description>
+    </item>
+
+    <item>
+      <title>Los algoritmos diseñan las fábricas inteligentes</title>
+      <link>https://expomanufactura.com.mx/media/los-algoritmos-disenan-las-fabricas-inteligentes/</link>
+      <description>La IA generativa como herramienta operativa en ingeniería. Reduce iteraciones, ajusta procesos en tiempo real y transforma la forma en que se toman decisiones.</description>
+    </item>
+
+    <item>
+      <title>Nancy Sánchez, Personaje de la Industria 2026</title>
+      <link>https://expomanufactura.com.mx/media/nancy-sanchez-personaje-de-la-industria-2026-un-reconocimiento-al-liderazgo-femenino-y-al-impulso-industrial-en-mexico/</link>
+      <description>Un reconocimiento al liderazgo femenino y al impulso industrial en México.</description>
+    </item>
+
+    <item>
+      <title>El capital verde cambia el piso industrial</title>
+      <link>https://expomanufactura.com.mx/media/el-capital-verde-cambia-el-piso-industrial/</link>
+      <description>El financiamiento verde no es más un instrumento reputacional y debe verse como una variable técnica de inversión.</description>
+    </item>
+  </channel>
+</rss>
